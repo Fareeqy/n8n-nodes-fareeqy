@@ -4,7 +4,7 @@
 	"codexVersion": "1.0",
 	"categories": ["Productivity"],
 	"resources": {
-		"credentialDocumentation": [{ "url": "https://app.fareeqy.com/settings/api_keys" }],
-		"primaryDocumentation": [{ "url": "https://fareeqy.com" }]
+		"credentialDocumentation": [{ "url": "https://github.com/Fareeqy/n8n-nodes-fareeqy#credential" }],
+		"primaryDocumentation": [{ "url": "https://github.com/Fareeqy/n8n-nodes-fareeqy#readme" }]
 	}
 }

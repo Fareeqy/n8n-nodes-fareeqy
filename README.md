@@ -9,7 +9,13 @@ In n8n: **Settings → Community nodes → Install**, package `n8n-nodes-fareeqy
 
 ## Credential
 
-**Fareeqy API**: a company API key (`frq_api_...`) from Fareeqy → Settings → API keys.
+**Fareeqy API** uses a company API key (`frq_api_...`):
+
+1. Open [Settings → API keys](https://app.fareeqy.com/settings/api_keys) in Fareeqy and
+   create a key. Name it `n8n`: comments and tasks it writes show that name.
+2. Choose the read and write level, or pick single permissions.
+3. Copy the key, which is shown once, and paste it into **API Key** in n8n. Leave
+   **Base URL** as it is.
 
 ## Operations
 
@@ -105,8 +111,9 @@ your Fareeqy credential in both nodes, then activate the workflow.
 }
 ```
 
-The API key needs these permissions: `projects:read`, `tasks:read`,
-`webhooks:read`, `webhooks:write` and `comments:write`.
+The API key needs these permissions: `account:read` (n8n's connection test uses
+it), `projects:read`, `tasks:read`, `webhooks:read`, `webhooks:write` and
+`comments:write`. The ready-made read and write level covers all of them.
 
 **Avoid a loop:** a workflow that starts on Comment Created and also writes a
 comment starts itself again. Put an **If** node between them that continues only

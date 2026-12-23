@@ -16,7 +16,7 @@ export class FareeqyApi implements ICredentialType {
 
 	icon: Icon = { light: 'file:../icons/fareeqy.svg', dark: 'file:../icons/fareeqy.svg' };
 
-	documentationUrl = 'https://app.fareeqy.com/settings/api_keys';
+	documentationUrl = 'https://github.com/Fareeqy/n8n-nodes-fareeqy#credential';
 
 	properties: INodeProperties[] = [
 		{
