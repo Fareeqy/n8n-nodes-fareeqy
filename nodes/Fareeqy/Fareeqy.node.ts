@@ -17,7 +17,7 @@ export class Fareeqy implements INodeType {
 		group: ['output'],
 		version: 1,
 		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
-		description: 'Create tasks, comments, events and majlis topics in Fareeqy (فريقي)',
+		description: 'Create tasks, comments, events and majlis topics in Fareeqy',
 		defaults: { name: 'Fareeqy' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],

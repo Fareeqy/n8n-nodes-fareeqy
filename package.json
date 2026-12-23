@@ -1,7 +1,7 @@
 {
 	"name": "n8n-nodes-fareeqy",
 	"version": "0.1.0",
-	"description": "n8n node for فريقي (fareeqy.com): create tasks, comments, events and majlis topics from any workflow.",
+	"description": "n8n node for Fareeqy (fareeqy.com): create tasks, comments, events and majlis topics from any workflow.",
 	"license": "MIT",
 	"homepage": "https://fareeqy.com",
 	"keywords": [

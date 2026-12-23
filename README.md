@@ -1,6 +1,6 @@
 # n8n-nodes-fareeqy
 
-n8n community node for [فريقي](https://fareeqy.com), the Arabic-first project
+n8n community node for [Fareeqy](https://fareeqy.com), the Arabic-first project
 management workspace.
 
 ## Install

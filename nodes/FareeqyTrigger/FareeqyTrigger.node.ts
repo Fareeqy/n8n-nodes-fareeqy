@@ -28,7 +28,7 @@ export class FareeqyTrigger implements INodeType {
 		group: ['trigger'],
 		version: 1,
 		subtitle: '={{$parameter["event"]}}',
-		description: 'Starts the workflow when something happens in Fareeqy (فريقي)',
+		description: 'Starts the workflow when something happens in Fareeqy',
 		defaults: { name: 'Fareeqy Trigger' },
 		inputs: [],
 		outputs: [NodeConnectionTypes.Main],
