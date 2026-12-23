@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-fareeqy.fareeqyTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Productivity"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://app.fareeqy.com/settings/api_keys" }],
+		"primaryDocumentation": [{ "url": "https://fareeqy.com" }]
+	}
+}
